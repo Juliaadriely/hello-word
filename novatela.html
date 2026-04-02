@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova tela</title>
+</head>
+<body>
+    <h1>aperte o botão</h1>
+    <p>aperte o botão para trocar a cor de fundo da tela.</p>
+
+    <button onclick="mudarcor()">Trocar cor</button>
+
+    <script>
+        function mudarcor() {
+            const cores = ["#FF5733", "#33FF57", "3357FF","#FF33A1"]
+            
+            const corAleatoria = cores[Match.floor(match.random()  * cores.length)]
+
+            document.body.style.backgroundColor = corAleatoria
+        }
+    </script>
+</body>
+</html>

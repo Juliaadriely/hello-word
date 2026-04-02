@@ -1,0 +1,6 @@
+o que e javascript?
+linguagem de programação que permite adicionar interatividade a sua pagina WEB
+javascript trabalha com interações fazer funcionar
+px-. genérico, usamos quando não precisamos redimensionar os elementos 
+% ->redimensiona conform elemento pai
+rem -> pega o valor passado no elemento  
